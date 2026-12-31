@@ -165,7 +165,7 @@ section { padding: clamp(56px, 8vw, 100px) 0; scroll-margin-top: 30px; }
   border: 48px solid transparent;
   border-image-source: url("assets/panel.png");
   border-image-slice: 24 fill;
-  border-image:width: 96px;
+  border-image-width: 96px;
   border-image-repeat: stretch;
 
   padding: 1px;
@@ -183,7 +183,7 @@ section { padding: clamp(56px, 8vw, 100px) 0; scroll-margin-top: 30px; }
   border: 48px solid transparent;
   border-image-source: url("assets/panel.png");
   border-image-slice: 24 fill;
-  border-image:width: 96px;
+  border-image-width: 96px;
   border-image-repeat: stretch;
 
   padding: 1px;
@@ -242,13 +242,18 @@ section { padding: clamp(56px, 8vw, 100px) 0; scroll-margin-top: 30px; }
 .contact-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 46px; align-items: start; }
 .contact-note { color: var(--muted); }
 form { 
-  border: 48px solid transparent;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+
+  /*border: 48px solid transparent;*/
+  border: clamp(12px, 5vw, 48px) solid transparent;
   border-image-source: url("assets/panel.png");
   border-image-slice: 24 fill;
-  border-image:width: 96px;
+  border-image-width: 96px;
   border-image-repeat: stretch;
 
-  padding: 1px;
+  padding: 12px;
 
   image-rendering: pixelated;
 }
