@@ -247,12 +247,21 @@ footer a { color: var(--text); text-decoration: none; }
     pointer-events: none;
 
     transition:
-      opacity 0.18s ease;
+      opacity 0.18s ease,
+      left 0.5s ease,
+      transform 0.5s ease,
+      width 0.5s ease,
+      max-height 0.5s ease;
   }
 
   .floating-logo.scrolled {
+    left: clamp(14px, 2.5vw, 30px);
+    transform: translateX(-50%);
+    width: clamp(200px, 22vw, 600px);
+    max-height: 400px;
     opacity: 0;
   }
+
   .site-nav { gap: 18px; padding: 14px 10px; flex-wrap: wrap; }
   .site-nav a { font-size: .68rem; }
   main { width: min(100% - 34px, var(--content)); }
