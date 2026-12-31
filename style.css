@@ -234,7 +234,25 @@ footer a { color: var(--text); text-decoration: none; }
   .hero { min-height: 280px; aspect-ratio: auto; padding: 42px 22px 34px; background-position: center; }
   .hero-copy { padding-top: 60px; }
   .title-logo { width: min(100%, 300px); max-height: 125px; }
-  .floating-logo { width: 82px; max-height: 66px; top: 12px; left: 14px; }
+  .floating-logo {
+    position: fixed;
+    z-index: 20;
+    top: clamp(14px, 2.5vw, 30px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: clamp(200px, 22vw, 600px);
+    max-height: 400px;
+    object-fit: contain;
+    filter: drop-shadow(0 3px 12px rgba(0,0,0,.55));
+    pointer-events: none;
+
+    transition:
+      opacity 0.18s ease;
+  }
+
+  .floating-logo.scrolled {
+    opacity: 0;
+  }
   .site-nav { gap: 18px; padding: 14px 10px; flex-wrap: wrap; }
   .site-nav a { font-size: .68rem; }
   main { width: min(100% - 34px, var(--content)); }
