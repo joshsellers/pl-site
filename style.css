@@ -291,13 +291,14 @@ input, select, textarea {
   background: none;
   image-rendering: pixelated;
 }
-input:focus, select:focus, textarea:focus { 
-  border-image-source: url("assets/input-focus.png");
-  outline: none;
-}
 
 input:hover, select:hover, textarea:hover {
   border-image-source: url("assets/input-hover.png");
+}
+
+input:focus, select:focus, textarea:focus { 
+  border-image-source: url("assets/input-focus.png");
+  outline: none;
 }
 
 textarea { min-height: 150px; resize: vertical; }
